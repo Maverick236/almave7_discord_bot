@@ -1,0 +1,6 @@
+pytest>=7.2,<8
+flake8>=6.0,<7
+mypy>=1.9,<2
+black>=24.1,<25
+isort>=5.12,<6
+coverage>=7.0,<8

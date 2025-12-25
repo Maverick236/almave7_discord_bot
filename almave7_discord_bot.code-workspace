@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../almave7_discord_bot"
+		},
+		{
+			"path": "../assets"
+		},
+		{
+			"path": "../Timestamp AI"
+		}
+	],
+	"settings": {
+		"powershell.cwd": "assets"
+	}
+}

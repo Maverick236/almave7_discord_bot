@@ -1,0 +1,171 @@
+{
+  "user_preferences": {
+    "711962490858111141": {
+      "name": "Almave7",
+      "first_seen": "2025-12-14T13:41:55.269763",
+      "interaction_count": 8,
+      "preferred_style": "casual",
+      "response_preference": 0.5
+    },
+    "1449811858210160893": {
+      "name": "Brave",
+      "first_seen": "2025-12-14T13:41:56.861476",
+      "interaction_count": 206,
+      "preferred_style": "balanced",
+      "response_preference": 0.5
+    },
+    "1449822604549554420": {
+      "name": "Cipher",
+      "first_seen": "2025-12-14T13:42:00.734618",
+      "interaction_count": 161,
+      "preferred_style": "balanced",
+      "response_preference": 0.5
+    },
+    "1449826557131755561": {
+      "name": "ShadowVanta",
+      "first_seen": "2025-12-14T13:42:01.738236",
+      "interaction_count": 180,
+      "preferred_style": "balanced",
+      "response_preference": 0.5
+    },
+    "1355705110680043600": {
+      "name": "Pizza Party (Twitch Streaming Community & Gaming community) #\ud83d\udcf9\u2502announcements-liv",
+      "first_seen": "2025-12-14T13:57:42.666115",
+      "interaction_count": 30,
+      "preferred_style": "balanced",
+      "response_preference": 0.5
+    }
+  },
+  "topic_interest": {
+    "711962490858111141": {
+      "ctf": 1
+    },
+    "1449811858210160893": {
+      "crypto": 1
+    },
+    "1449822604549554420": {},
+    "1449826557131755561": {
+      "crypto": 6,
+      "learning": 5
+    },
+    "1355705110680043600": {}
+  },
+  "response_success": {
+    "hello|hi|hey|sup|yo": {
+      "attempts": 48,
+      "successes": 48,
+      "success_rate": 1.0
+    },
+    "ctf|challenge|hack": {
+      "attempts": 1,
+      "successes": 1,
+      "success_rate": 1.0
+    },
+    "owner|admin|almave": {
+      "attempts": 1,
+      "successes": 1,
+      "success_rate": 1.0
+    }
+  },
+  "conversation_patterns": {
+    "711962490858111141": [
+      "hey",
+      "whats an up incoming ctf",
+      "stop everyone",
+      "no",
+      "hey guys",
+      "stop",
+      "all of u stop",
+      "hey guys"
+    ],
+    "1449811858210160893": [
+      "greetings, warrior! \ud83d\udee1\ufe0f",
+      "ready for action! \ud83d\udcaa",
+      "greetings, warrior! \ud83d\udee1\ufe0f",
+      "let's do this! \ud83d\udd25",
+      "let's do this! \ud83d\udd25",
+      "stand strong! \u2694\ufe0f",
+      "greetings, warrior! \ud83d\udee1\ufe0f",
+      "ready for action! \ud83d\udcaa",
+      "greetings, warrior! \ud83d\udee1\ufe0f",
+      "vantamave, let's do this! \ud83d\udd25",
+      "let's do this! \ud83d\udd25",
+      "ready for action! \ud83d\udcaa",
+      "ready for action! \ud83d\udcaa",
+      "stand strong! \u2694\ufe0f",
+      "vantamave, stand strong! \u2694\ufe0f",
+      "vantamave, let's do this! \ud83d\udd25",
+      "ready for action! \ud83d\udcaa",
+      "vantamave, ready for action! \ud83d\udcaa",
+      "let's do this! \ud83d\udd25",
+      "stand strong! \u2694\ufe0f"
+    ],
+    "1449822604549554420": [
+      "let's go! \ud83d\udd0d",
+      "brave, signal received. \ud83d\udd10",
+      "connection established. \ud83d\udce1",
+      "vantamave, signal received. \ud83d\udd10",
+      "connection established. \ud83d\udce1",
+      "connection established. \ud83d\udce1",
+      "connection established. \ud83d\udce1",
+      "handshake acknowledged... \ud83d\udd11",
+      "greetings, seeker of knowledge... \ud83e\udde9",
+      "connection established. \ud83d\udce1",
+      "handshake acknowledged... \ud83d\udd11",
+      "vantamave, handshake acknowledged... \ud83d\udd11",
+      "signal received. \ud83d\udd10",
+      "vantamave, handshake acknowledged... \ud83d\udd11",
+      "greetings, seeker of knowledge... \ud83e\udde9",
+      "connection established. \ud83d\udce1",
+      "signal received. \ud83d\udd10",
+      "connection established. \ud83d\udce1",
+      "vantamave, greetings, seeker of knowledge... \ud83e\udde9",
+      "signal received. \ud83d\udd10"
+    ],
+    "1449826557131755561": [
+      "*brief nod* ...",
+      "brave, ... \ud83d\udc41\ufe0f",
+      "right?! \ud83c\udf11",
+      "*brief nod* ...",
+      "*brief nod* ...",
+      "seen. \ud83e\udd77",
+      "i see everything... \ud83d\udc41\ufe0f",
+      "... \ud83d\udc41\ufe0f",
+      "*brief nod* ...",
+      "right?! \ud83c\udf11",
+      "vantamave, seen. \ud83e\udd77",
+      "vantamave, *brief nod* ...",
+      "... \ud83d\udc41\ufe0f",
+      "brave, *brief nod* ...",
+      "seen. \ud83e\udd77",
+      "the shadows reveal more than light... \ud83c\udf11",
+      "vantamave, *brief nod* ...",
+      "*brief nod* ...",
+      "seen. \ud83e\udd77",
+      "seen. \ud83e\udd77"
+    ],
+    "1355705110680043600": [
+      "@itsreallylynx is now live!",
+      "@kpfirepawzoss is now live!",
+      "@nothatotherjake is now live! @spotlight streamer notifications",
+      "@toxi_tlc is now live!",
+      "@biackandyellow is now live!",
+      "@djcam794 is now live!",
+      "@thejerseyhermit is now live!",
+      "@ryokogema is now live!",
+      "@djnatertot is now live!",
+      "@ubarai1 is now live!",
+      "@potatopcti_super is now live!",
+      "@quialal is now live!",
+      "@humptydumptypsn is now live!",
+      "@littledemonkitten is now live!",
+      "@vibeswkesh is now live!",
+      "@rybreadguy_tlc is now live!",
+      "@mightypeacock is now live!",
+      "@brycehiz is now live!",
+      "@sassyhorrorqueen is now live!",
+      "@underscorepower is now live!"
+    ]
+  },
+  "last_updated": "2025-12-14T21:03:39.051614"
+}
